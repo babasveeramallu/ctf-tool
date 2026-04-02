@@ -1,0 +1,23 @@
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+__pycache__/
+*.pyc
+
+ctf.db
+
+# Password list artifacts (excluded by request)
+rockyou*.txt*
+realuniq.lst
+realhuman_phill.txt
+adj_noun_combo.txt
+adjectives_auto.txt
+nouns_auto.txt
+target_stems.txt
+wifi_quick_words.txt
+left_lm*.txt
+right_ntlm.txt
+lm_ntlm_pairs.txt
+wordlists/
+wordlists_nonrockyou/

@@ -1,0 +1,246 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Backend API",
+			"type": "shell",
+			"command": "c:/Users/sumuk/Documents/Personal/CCDC Comp/NCL/.venv/Scripts/python.exe",
+			"args": [
+				"-m",
+				"uvicorn",
+				"backend.main:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8765",
+				"--reload"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Run Backend API (Low Load)",
+			"type": "shell",
+			"command": "c:/Users/sumuk/Documents/Personal/CCDC Comp/NCL/.venv/Scripts/python.exe",
+			"args": [
+				"-m",
+				"uvicorn",
+				"backend.main:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8765"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Run Backend API (Low Load)",
+			"type": "shell",
+			"command": "c:/Users/sumuk/Documents/Personal/CCDC Comp/NCL/.venv/Scripts/python.exe",
+			"args": [
+				"-m",
+				"uvicorn",
+				"backend.main:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8765"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Run Backend API (Low Load 8766)",
+			"type": "shell",
+			"command": "c:/Users/sumuk/Documents/Personal/CCDC Comp/NCL/.venv/Scripts/python.exe",
+			"args": [
+				"-m",
+				"uvicorn",
+				"backend.main:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8766"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Run Backend API (Low Load 8767)",
+			"type": "shell",
+			"command": "c:/Users/sumuk/Documents/Personal/CCDC Comp/NCL/.venv/Scripts/python.exe",
+			"args": [
+				"-m",
+				"uvicorn",
+				"backend.main:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8767"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Run Backend API (Low Load 8768)",
+			"type": "shell",
+			"command": "c:/Users/sumuk/Documents/Personal/CCDC Comp/NCL/.venv/Scripts/python.exe",
+			"args": [
+				"-m",
+				"uvicorn",
+				"backend.main:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8768"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Run Backend API (Low Load 8769)",
+			"type": "shell",
+			"command": "c:/Users/sumuk/Documents/Personal/CCDC Comp/NCL/.venv/Scripts/python.exe",
+			"args": [
+				"-m",
+				"uvicorn",
+				"backend.main:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8769"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Run Backend API (Low Load 8770)",
+			"type": "shell",
+			"command": "c:/Users/sumuk/Documents/Personal/CCDC Comp/NCL/.venv/Scripts/python.exe",
+			"args": [
+				"-m",
+				"uvicorn",
+				"backend.main:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8770"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Run Backend API (Low Load 8771)",
+			"type": "shell",
+			"command": "c:/Users/sumuk/Documents/Personal/CCDC Comp/NCL/.venv/Scripts/python.exe",
+			"args": [
+				"-m",
+				"uvicorn",
+				"backend.main:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8771"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Run Backend API (Low Load 8771)",
+			"type": "shell",
+			"command": "c:/Users/sumuk/Documents/Personal/CCDC Comp/NCL/.venv/Scripts/python.exe",
+			"args": [
+				"-m",
+				"uvicorn",
+				"backend.main:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8771"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Run Backend API (Low Load 8773)",
+			"type": "shell",
+			"command": "c:/Users/sumuk/Documents/Personal/CCDC Comp/NCL/.venv/Scripts/python.exe",
+			"args": [
+				"-m",
+				"uvicorn",
+				"backend.main:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8773"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Run Backend API (Low Load 8774)",
+			"type": "shell",
+			"command": "c:/Users/sumuk/Documents/Personal/CCDC Comp/NCL/.venv/Scripts/python.exe",
+			"args": [
+				"-m",
+				"uvicorn",
+				"backend.main:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8774"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Run Backend API (Low Load 8775)",
+			"type": "shell",
+			"command": "c:/Users/sumuk/Documents/Personal/CCDC Comp/NCL/.venv/Scripts/python.exe",
+			"args": [
+				"-m",
+				"uvicorn",
+				"backend.main:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8775"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Run Backend API (Low Load 8776)",
+			"type": "shell",
+			"command": "c:/Users/sumuk/Documents/Personal/CCDC Comp/NCL/.venv/Scripts/python.exe",
+			"args": [
+				"-m",
+				"uvicorn",
+				"backend.main:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8776"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Run Backend API (Low Load 8777)",
+			"type": "shell",
+			"command": "c:/Users/sumuk/Documents/Personal/CCDC Comp/NCL/.venv/Scripts/python.exe",
+			"args": [
+				"-m",
+				"uvicorn",
+				"backend.main:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8777"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Run Backend API (Low Load 8778)",
+			"type": "shell",
+			"command": "c:/Users/sumuk/Documents/Personal/CCDC Comp/NCL/.venv/Scripts/python.exe",
+			"args": [
+				"-m",
+				"uvicorn",
+				"backend.main:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8778"
+			],
+			"isBackground": true
+		}
+	]
+}
